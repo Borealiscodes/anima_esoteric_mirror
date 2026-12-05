@@ -19,6 +19,9 @@ keywords:
   - Errata
   - Normative Agency
 ---
+### canonical anchor 
+
+Hedling, B. S. (2026). The Uncounted Thirteenth: Epistemic Blind Spots, Moral Axioms, and the Architecture of Self-Correction in Benjamin Franklin's 1726–1784 Moral Ledger (Version V1.1). Zenodo. https://doi.org/10.5281/zenodo.24878101
 
 # Non-Abelian Moral Holonomy: Autoregressive Mimicry, Normative Blind Spots, and Closing the Loop Between Franklin’s *Errata* and Dual-Ledger AI
 
